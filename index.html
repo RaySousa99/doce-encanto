@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doce Encanto · Confeitaria Artesanal</title>
+<meta name="description" content="Bolos artesanais feitos à mão. Veja o cardápio, as novidades da semana e encomende seu bolo ou peça um orçamento de bolo personalizado pelo WhatsApp.">
+<meta name="theme-color" content="#8c3b52">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://raysousa99.github.io/doce-encanto/">
+<meta property="og:title" content="Doce Encanto · Confeitaria Artesanal">
+<meta property="og:description" content="Bolos artesanais feitos à mão. Encomende pelo WhatsApp.">
+<meta property="og:image" content="https://raysousa99.github.io/doce-encanto/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://raysousa99.github.io/doce-encanto/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo"><span id="nomeLoja">Doce Encanto</span><small>Confeitaria Artesanal</small></a>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="#novidades">Novidades</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#personalizados">Personalizados</a>
+      <a href="#como">Como encomendar</a>
+    </nav>
+    <div class="acoes-topo">
+      <a href="#cardapio" class="btn-topo">Encomendar</a>
+      <button class="btn-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="surge">
+      <span class="selo">🌸 Feito à mão, com muito amor</span>
+      <h1>Bolos que deixam cada momento mais <em>doce</em></h1>
+      <p>Receitas caseiras, ingredientes selecionados e um toque de carinho em cada fatia. Escolha seu favorito e encomende direto pelo WhatsApp.</p>
+      <div class="hero-btns">
+        <a href="#cardapio" class="btn btn-principal">Ver cardápio 🎂</a>
+        <a href="#personalizados" class="btn btn-linha">Bolo personalizado</a>
+      </div>
+      <div class="hero-info" id="destaques"></div>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <div class="circulo"></div>
+      <span class="flor" style="top:8%;left:12%">🌸</span>
+      <span class="flor" style="bottom:12%;right:10%;animation-delay:1s">🍓</span>
+      <span class="flor" style="top:18%;right:14%;animation-delay:2s">✨</span>
+      <div id="boloHero"></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOVIDADES -->
+<section id="novidades">
+  <div class="container">
+    <div class="titulo surge">
+      <span class="script">Acabou de sair do forno</span>
+      <h2>Novidades da Semana</h2>
+      <div class="enfeite">✦</div>
+    </div>
+    <div class="novidades" id="listaNovidades"></div>
+  </div>
+</section>
+
+<!-- CARDÁPIO -->
+<section id="cardapio">
+  <div class="container">
+    <div class="titulo surge">
+      <span class="script">Nosso cardápio</span>
+      <h2>Bolos Disponíveis</h2>
+      <p>Escolha o seu, toque em <b>Encomendar</b> e a gente conversa no WhatsApp.</p>
+      <div class="enfeite">✦</div>
+    </div>
+    <div class="filtros" id="filtros"></div>
+    <div class="grade" id="listaBolos"></div>
+  </div>
+</section>
+
+<!-- PERSONALIZADOS -->
+<section id="personalizados">
+  <div class="container">
+    <div class="titulo surge">
+      <span class="script">Do seu jeitinho</span>
+      <h2>Bolos Personalizados</h2>
+      <p>Aniversários, casamentos, chá revelação, batizados… Criamos o bolo dos seus sonhos!</p>
+    </div>
+    <div class="pers-grid">
+      <div class="pers-lista surge">
+        <div class="pers-item"><div class="ic">🎂</div><div><h4>Tamanho sob medida</h4><p>De bolos intimistas a festas com muitos convidados.</p></div></div>
+        <div class="pers-item"><div class="ic">🎨</div><div><h4>Tema e decoração</h4><p>Cores, flores naturais, topos e acabamentos exclusivos.</p></div></div>
+        <div class="pers-item"><div class="ic">🍫</div><div><h4>Massa e recheio à escolha</h4><p>Combine os sabores que você mais ama.</p></div></div>
+        <div><span class="consulta">💌 VALOR A CONSULTAR</span></div>
+      </div>
+      <form class="pers surge" id="formPers">
+        <h3>Monte seu pedido</h3>
+        <p>Preencha e envie, a gente responde com o orçamento rapidinho.</p>
+        <div class="campos">
+          <div class="campo"><label for="pNome">Seu nome</label><input id="pNome" required placeholder="Ex: Maria" autocomplete="given-name"></div>
+          <div class="campo"><label for="pData">Data da festa</label><input id="pData" type="date" required></div>
+          <div class="campo"><label for="pOcasiao">Ocasião</label>
+            <select id="pOcasiao"><option>Aniversário</option><option>Casamento</option><option>Chá revelação</option><option>Chá de bebê</option><option>Batizado</option><option>Noivado</option><option>Outro</option></select></div>
+          <div class="campo"><label for="pTamanho">Quantidade de pessoas</label>
+            <select id="pTamanho"><option>Até 15 pessoas</option><option>15 a 30 pessoas</option><option>30 a 50 pessoas</option><option>50 a 80 pessoas</option><option>Mais de 80 pessoas</option></select></div>
+          <div class="campo"><label for="pMassa">Massa</label>
+            <select id="pMassa"><option>Baunilha</option><option>Chocolate</option><option>Red velvet</option><option>Cenoura</option><option>Coco</option><option>Ainda não sei</option></select></div>
+          <div class="campo"><label for="pRecheio">Recheio</label>
+            <select id="pRecheio"><option>Brigadeiro</option><option>Ninho com morango</option><option>Doce de leite</option><option>Prestígio</option><option>Frutas vermelhas</option><option>Ainda não sei</option></select></div>
+          <div class="campo cheio"><label for="pTema">Tema / cores / ideia</label><textarea id="pTema" placeholder="Ex: tema jardim encantado, tons de rosa e lilás, com flores naturais…"></textarea></div>
+        </div>
+        <button type="submit" class="btn">
+          <svg viewBox="0 0 32 32" fill="#fff" width="20"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6.4 18.2c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.7-5.6-4.9-.2-.2-1.4-1.8-1.4-3.5s.9-2.4 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.4.4-.2.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.4.5-.3.8-.2.3.1 2.1 1 2.4 1.2.4.2.6.3.7.4.1.3.1.9-.1 1.6z"/></svg>
+          Pedir orçamento no WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como" style="background:var(--rosa-claro)">
+  <div class="container">
+    <div class="titulo surge">
+      <span class="script">Simples assim</span>
+      <h2>Como Encomendar</h2>
+      <div class="enfeite">✦</div>
+    </div>
+    <div class="passos">
+      <div class="passo surge"><div class="num">1</div><h4>Escolha</h4><p>Veja o cardápio ou monte seu bolo personalizado.</p></div>
+      <div class="passo surge"><div class="num">2</div><h4>Chame no Zap</h4><p>Toque em encomendar e a mensagem já vai prontinha.</p></div>
+      <div class="passo surge"><div class="num">3</div><h4>Confirme</h4><p>Combinamos data, entrega ou retirada e pagamento.</p></div>
+      <div class="passo surge"><div class="num">4</div><h4>Aproveite</h4><p>Receba seu bolo fresquinho e feito com carinho. 💕</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="logo" id="nomeRodape">Doce Encanto</div>
+    <p>Bolos artesanais para tornar seus momentos inesquecíveis.</p>
+    <div class="contatos">
+      <span>📍 <b id="cidade">Sua Cidade - UF</b></span>
+      <span>🕒 <b id="horario">Ter a Sáb · 9h às 18h</b></span>
+      <span>📱 <b id="zapTexto"></b></span>
+      <span>📸 <a id="insta" target="_blank" rel="noopener">@doceencanto</a></span>
+    </div>
+    <div class="copy">© <span id="ano"></span> <span id="nomeCopy">Doce Encanto</span> · Encomendas com antecedência mínima de <span id="antecedencia">2</span> dias
+      <p class="credito">Site desenvolvido por <a href="https://raysousa99.github.io/portfolio/" target="_blank" rel="noopener">Ray Sousa</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="zap-flutuante" id="zapFlutuante" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6.4 18.2c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.7-5.6-4.9-.2-.2-1.4-1.8-1.4-3.5s.9-2.4 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.4.4-.2.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.4.5-.3.8-.2.3.1 2.1 1 2.4 1.2.4.2.6.3.7.4.1.3.1.9-.1 1.6z"/></svg>
+</a>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
