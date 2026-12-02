@@ -2,8 +2,6 @@
 
 Site de encomendas para confeitaria artesanal, com cardápio, novidades da semana, pedido de bolo personalizado e encomenda direto pelo WhatsApp com a mensagem pronta.
 
-**[Ver o site no ar](https://raysousa99.github.io/doce-encanto/)**
-
 ![Capa do projeto Doce Encanto](img/capa.webp)
 
 ## Funcionalidades
